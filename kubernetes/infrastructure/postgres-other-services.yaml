@@ -85,8 +85,6 @@ spec:
         - name: postgres-storage
           mountPath: /var/lib/postgresql/data
           subPath: postgres
-        # Initialisation des bases de données
-        volumeMounts:
         - name: init-scripts
           mountPath: /docker-entrypoint-initdb.d
         livenessProbe:
